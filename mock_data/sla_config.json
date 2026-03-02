@@ -1,0 +1,16 @@
+{
+  "sla_rules": [
+    {"job_id": "JOB001", "name": "ETL_VENDAS_DIARIO", "max_duration_min": 30, "must_finish_by": "02:00", "criticality": "HIGH"},
+    {"job_id": "JOB002", "name": "ETL_FINANCEIRO_MENSAL", "max_duration_min": 60, "must_finish_by": "04:00", "criticality": "CRITICAL"},
+    {"job_id": "JOB003", "name": "BACKUP_DB_NOTURNO", "max_duration_min": 90, "must_finish_by": "05:00", "criticality": "HIGH"},
+    {"job_id": "JOB005", "name": "SYNC_CRM_ERP", "max_duration_min": 15, "must_finish_by": "06:00", "criticality": "MEDIUM"},
+    {"job_id": "JOB006", "name": "CARGA_DW_CLIENTES", "max_duration_min": 20, "must_finish_by": "06:30", "criticality": "CRITICAL"}
+  ],
+  "executions": [
+    {"job_id": "JOB001", "status": "Ended OK", "duration_min": 15},
+    {"job_id": "JOB002", "status": "Ended Not OK", "duration_min": 3},
+    {"job_id": "JOB003", "status": "Ended OK", "duration_min": 45},
+    {"job_id": "JOB005", "status": "Ended OK", "duration_min": 8},
+    {"job_id": "JOB006", "status": "Ended Not OK", "duration_min": 1}
+  ]
+}
